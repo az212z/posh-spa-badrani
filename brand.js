@@ -1,0 +1,1 @@
+window.BRAND={"slug": "posh-spa-badrani", "latin": "POSH", "primary": "#523d32", "paper": "#fffbf5", "accent": "#97764c", "font": "Brand", "services": ["تسريحات الشعر", "الصبغات", "المكياج", "فن الأظافر", "الرموش", "جل إكستنشن"], "name": "بوش صالون وسبا · البدراني", "wa": "https://wa.me/966556705300"};
